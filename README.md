@@ -1,19 +1,21 @@
 # Hi, I'm Alan Coelho Gomes 👋
 
-**IT Support & Infrastructure | Field Support Engineer | Builder of practical tools**
+**IT Support Specialist | Remote L1/L2 Support | Builder of practical tools**
 
 I keep people and machines working — and when a process is slow or fragile, I build software to fix it.
 
-- 🛠️ 3 years of hands-on IT support (L1/L2) and infrastructure, including an estate of **950+ workstations** in the public sector and onsite **Dell & Lenovo** field engineering
+- 🛠️ 3 years of hands-on L1/L2 IT support in public-sector and small-business environments, including a network of ~200 public schools and onsite **Dell & Lenovo** repairs
 - 🇮🇪 Nearly 2 years living and working full-time in **Cork, Ireland** — fluent English (C1)
-- 🎓 Associate Degree (Technologist) in Systems Analysis and Development — UNINTER (2026)
-- 📍 Petrolina, Brazil · open to relocating to **Ireland or the UK**
+- 🎓 Technologist Degree (Tecnólogo) in Systems Analysis and Development — UNINTER (2026)
+- 📍 Petrolina, Brazil (UTC−3) · **open to remote roles** (contractor / B2B) across Americas and European time zones
 
 ---
 
 ### 🧰 Tech I work with
 
-**Support & infrastructure:** Windows Server · Active Directory · Group Policy · Microsoft 365 · Entra ID · Intune/SCCM · macOS · Jamf · Okta · Google Workspace · ServiceNow · Jira · TCP/IP, DNS, DHCP, VPN · Cisco/Aruba switching · Dell/Lenovo hardware diagnostics
+**Support & systems:** Windows 10/11 · Windows Server · Active Directory · Group Policy · Microsoft 365 · remote support (AnyDesk) · TCP/IP, DNS, DHCP, VPN · Cisco/Aruba switches · Dell/Lenovo hardware diagnostics · printers, VoIP, meeting-room AV
+
+**Also used (small-business clients):** macOS · Google Workspace · Okta · Slack · Jamf
 
 **Building & automation:** TypeScript · React · Next.js · React Native/Expo · Supabase/PostgreSQL · SQLite · Python · PowerShell · Bash · ESP32 (C++)
 
@@ -31,12 +33,12 @@ I keep people and machines working — and when a process is slow or fragile, I 
 
 ---
 
-### 📜 Certifications
+### 📜 Courses & certificates
 
-Google Data Analytics Professional Certificate · Cisco Networking Academy · SOLAS Safe Pass (Ireland) · Manual Handling (Ireland)
+Google Data Analytics Professional Certificate (2025) · Cisco Networking Academy — Ethical Hacker; Introduction to Cybersecurity (2026)
 
 ---
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/alancoelhogomes)
+[LinkedIn](https://www.linkedin.com/in/alancoelhogomes) · alancoelhog8@gmail.com
